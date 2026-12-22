@@ -1,37 +1,53 @@
 <!doctype html>
 <html lang="bn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#171326">
-<title>কাপল ওয়ার্ল্ড — একসাথে খেলি</title>
-<meta name="description" content="কাপল ও বন্ধুদের জন্য বাংলা অনলাইন গেমের জগৎ।">
+<title>কাপল ওয়ার্ল্ড | একসাথে খেলি</title>
+<meta name="description" content="কাপল, বন্ধু ও সবার জন্য বাংলা গেমিং প্ল্যাটফর্ম।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topbar">
- <a class="brand" href="#"><span class="mark">♡</span> কাপল <b>ওয়ার্ল্ড</b></a>
- <nav><a href="#games">গেমসমূহ</a><a href="#how">যেভাবে খেলবে</a></nav>
- <a class="top-btn" href="#games">গেম বেছে নাও</a>
+<header class="header">
+  <a class="logo" href="#"><span class="logo-mark">♡</span><span>কাপল <b>ওয়ার্ল্ড</b><small>একসাথে খেলি</small></span></a>
+  <nav><a href="#rooms">রুম</a><a href="#games">গেমসমূহ</a><a href="#about">কীভাবে খেলবে</a></nav>
+  <a class="header-cta" href="#rooms">খেলা শুরু <span>↗</span></a>
 </header>
 <main>
 <section class="hero">
- <div>
-  <p class="eyebrow">খেলি • হাসি • একে অপরকে জানি</p>
-  <h1>একসাথে খেলো,<br><span>মজার সময় কাটাও।</span></h1>
-  <p class="intro">একাই খেলো, সঙ্গীর সঙ্গে খেলো, কিংবা বন্ধুদের চ্যালেঞ্জ দাও। ধাঁধা, কুইজ, স্মৃতির খেলা আর মজার অনেক আয়োজন—সব এক জায়গায়।</p>
-  <div class="actions"><a class="primary" href="#games">গেম শুরু করো ↗</a><a class="secondary" href="#how">কীভাবে খেলবে?</a></div>
-  <div class="note"><i></i> একা ও একসাথে খেলার জন্য তৈরি</div>
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="pulse"></span> বন্ধু, কাপল ও সবার খেলার জায়গা</div>
+  <h1>একসাথে খেলো।<br><em>মজার সময় কাটাও।</em></h1>
+  <p>সঙ্গী, বন্ধু কিংবা একা—ধাঁধা, কুইজ আর মজার চ্যালেঞ্জে ভরে উঠুক তোমার সময়। নিজের রুম তৈরি করো, অথবা গেম বেছে নাও।</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#rooms">রুম তৈরি করো <span>→</span></a><a class="text-link" href="#games">গেমগুলো দেখো ↓</a></div>
+  <div class="hero-meta"><span>✦ ২৬টি গেমের সংগ্রহ</span><span>♡ একা বা একসাথে</span><span>বাংলায় খেলো</span></div>
  </div>
- <div class="art"><div class="ring r1"></div><div class="ring r2"></div><div class="float f1">✦</div><div class="float f2">♡</div><div class="playcard"><small>কাপল ওয়ার্ল্ড</small><div class="heart">♡</div><div class="cardfoot"><span>তোমার খেলার<br>নতুন ঠিকানা</span><b>চলো খেলি →</b></div></div></div>
+ <div class="hero-art" aria-label="কাপল ওয়ার্ল্ডের অলংকারমূলক নকশা">
+  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="spark spark-one">✦</div><div class="spark spark-two">♡</div>
+  <div class="hero-card"><div class="card-top"><span>♡ COUPLE WORLD</span><span class="live-dot">●</span></div><div class="big-heart">♡</div><div class="card-bottom"><div><small>আজকের খেলা</small><strong>একসাথে মজা হোক!</strong></div><span class="round-arrow">↗</span></div></div>
+  <div class="float-chip chip-top">🎲 <span>চলো খেলি!</span></div><div class="float-chip chip-bottom">💬 <span>তোমার পালা</span></div>
+ </div>
 </section>
-<section class="games" id="games">
- <div class="heading"><div><p class="eyebrow">তোমার পছন্দের খেলা বেছে নাও</p><h2>২৬টি মজার গেম</h2></div><span class="count">একাই • দুজনে • বন্ধুদের সঙ্গে</span></div>
- <div class="filters"><button class="filter active" data-filter="সব">সব গেম</button><button class="filter" data-filter="ধাঁধা">ধাঁধা</button><button class="filter" data-filter="কুইজ">কুইজ</button><button class="filter" data-filter="কাপল">কাপল</button><button class="filter" data-filter="মজার">মজার খেলা</button></div>
- <div class="grid" id="gameGrid"></div>
+<section class="room-section" id="rooms">
+ <div class="section-heading"><div><span class="eyebrow">একসাথে খেলার শুরু</span><h2>তোমার রুম, তোমার নিয়ম</h2></div><p>বন্ধুকে কোড পাঠাও, একই রুমে যোগ দাও।</p></div>
+ <div class="room-grid">
+  <article class="room-card create-card"><div class="room-icon">＋</div><span class="mini-label">হোস্ট হও</span><h3>নতুন রুম তৈরি করো</h3><p>একটি রুম কোড তৈরি করে সঙ্গী বা বন্ধুকে পাঠানোর জন্য প্রস্তুত হও।</p><button class="btn btn-primary" id="createRoom">রুম তৈরি করো <span>→</span></button></article>
+  <article class="room-card join-card"><div class="room-icon">⌁</div><span class="mini-label">আমন্ত্রণ পেয়েছ?</span><h3>কোড দিয়ে যোগ দাও</h3><p>বন্ধুর দেওয়া রুম কোড লিখে যোগ দেওয়ার চেষ্টা করো।</p><form id="joinForm"><label class="sr-only" for="roomCode">রুম কোড</label><input id="roomCode" maxlength="6" placeholder="যেমন: A7K9Q2" autocomplete="off"><button class="btn btn-light" type="submit">রুমে প্রবেশ <span>→</span></button></form></article>
+ </div>
+ <div class="room-notice" id="roomNotice" role="status">ℹ️ রুমের স্ক্রিন ও কোডের নমুনা এখানে দেখানো হচ্ছে। আলাদা ফোনে সত্যিকারের অনলাইন রুম চালাতে Firebase সংযোগের ধাপ এখনো বাকি।</div>
 </section>
-<section class="how" id="how"><div><p class="eyebrow">খুব সহজ</p><h2>খেলা শুরু করতে বেশি কিছু লাগবে না।</h2><p>একটি গেম বেছে নাও। একা খেলতে পারো, অথবা পাশে থাকা সঙ্গীকে নিয়ে পালা করে খেলো। অনলাইন রুম ও র‍্যান্ডম ম্যাচ পরের ধাপে যুক্ত হবে।</p></div><div class="steps"><div><b>০১</b><span>পছন্দের গেম বেছে নাও</span></div><div><b>০২</b><span>একাই বা সঙ্গীকে নিয়ে খেলো</span></div><div><b>০৩</b><span>প্রশ্নের উত্তর দাও, পয়েন্ট জেতো</span></div></div></section>
+<section class="games-section" id="games">
+ <div class="section-heading"><div><span class="eyebrow">পছন্দেরটা বেছে নাও</span><h2>গেমের দুনিয়া</h2></div><p>২৬টি গেম—একাই, দুজনে বা বন্ধুদের সঙ্গে।</p></div>
+ <div class="filters" role="group" aria-label="গেমের বিভাগ"><button class="filter active" data-filter="সব">সব গেম <b>২৬</b></button><button class="filter" data-filter="ধাঁধা">ধাঁধা</button><button class="filter" data-filter="কুইজ">কুইজ</button><button class="filter" data-filter="কাপল">কাপল</button><button class="filter" data-filter="মজার">মজার খেলা</button></div>
+ <div class="game-grid" id="gameGrid"></div>
+</section>
+<section class="how-section" id="about"><div><span class="eyebrow">খেলার নিয়ম সহজ</span><h2>তিন ধাপে<br>শুরু করে দাও।</h2><p>এখন গেমের ডেমো একা বা পাশে থাকা সঙ্গীর সঙ্গে পালা করে খেলতে পারো। অনলাইন রুম চালুর জন্য সার্ভার সংযোগ আলাদাভাবে সেট করতে হবে।</p></div><div class="how-steps"><div><b>০১</b><span><strong>রুম তৈরি বা যোগ দাও</strong><small>কোড ব্যবহার করে বন্ধুকে আমন্ত্রণ জানাও।</small></span></div><div><b>০২</b><span><strong>একটি গেম বেছে নাও</strong><small>ধাঁধা, কুইজ বা কাপল গেম থেকে পছন্দ করো।</small></span></div><div><b>০৩</b><span><strong>পালা করে খেলো</strong><small>উত্তর দাও, মজা করো, পয়েন্ট জমানো শুরু করো।</small></span></div></div></section>
 </main>
-<footer><a class="brand" href="#"><span class="mark">♡</span> কাপল <b>ওয়ার্ল্ড</b></a><span>সবার প্রতি সম্মান রেখে খেলো।</span><span>© ২০২৬ কাপল ওয়ার্ল্ড</span></footer>
-<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="বন্ধ করো">×</button><p class="eyebrow" id="modeLabel">গেম</p><h2 id="modalTitle">খেলা</h2><p id="prompt" class="prompt"></p><div id="answerArea"></div><div class="modal-actions"><button class="secondary-btn" id="next">আরেকটি প্রশ্ন</button><button class="primary-btn" id="done">শেষ</button></div><p class="feedback" id="feedback" aria-live="polite"></p></div></div>
+<footer><a class="logo" href="#"><span class="logo-mark">♡</span><span>কাপল <b>ওয়ার্ল্ড</b><small>একসাথে খেলি</small></span></a><span>সবার প্রতি সম্মান রেখে খেলো।</span><span>© ২০২৬ কাপল ওয়ার্ল্ড</span></footer>
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="বন্ধ করো">×</button><span class="eyebrow" id="modalCategory">গেম</span><h2 id="modalTitle">খেলা</h2><p id="question"></p><input id="answer" placeholder="তোমার উত্তর লিখো…" autocomplete="off"><div class="modal-actions"><button class="btn btn-outline" id="nextQuestion">পরের প্রশ্ন</button><button class="btn btn-primary" id="checkAnswer">উত্তর দেখো</button></div><p class="answer-feedback" id="answerFeedback" aria-live="polite"></p></div></div>
 <script src="script.js"></script>
 </body></html>
