@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171326">
+<title>কাপল ওয়ার্ল্ড — একসাথে খেলি</title>
+<meta name="description" content="কাপল ও বন্ধুদের জন্য বাংলা অনলাইন গেমের জগৎ।">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#"><span class="mark">♡</span> কাপল <b>ওয়ার্ল্ড</b></a>
+ <nav><a href="#games">গেমসমূহ</a><a href="#how">যেভাবে খেলবে</a></nav>
+ <a class="top-btn" href="#games">গেম বেছে নাও</a>
+</header>
+<main>
+<section class="hero">
+ <div>
+  <p class="eyebrow">খেলি • হাসি • একে অপরকে জানি</p>
+  <h1>একসাথে খেলো,<br><span>মজার সময় কাটাও।</span></h1>
+  <p class="intro">একাই খেলো, সঙ্গীর সঙ্গে খেলো, কিংবা বন্ধুদের চ্যালেঞ্জ দাও। ধাঁধা, কুইজ, স্মৃতির খেলা আর মজার অনেক আয়োজন—সব এক জায়গায়।</p>
+  <div class="actions"><a class="primary" href="#games">গেম শুরু করো ↗</a><a class="secondary" href="#how">কীভাবে খেলবে?</a></div>
+  <div class="note"><i></i> একা ও একসাথে খেলার জন্য তৈরি</div>
+ </div>
+ <div class="art"><div class="ring r1"></div><div class="ring r2"></div><div class="float f1">✦</div><div class="float f2">♡</div><div class="playcard"><small>কাপল ওয়ার্ল্ড</small><div class="heart">♡</div><div class="cardfoot"><span>তোমার খেলার<br>নতুন ঠিকানা</span><b>চলো খেলি →</b></div></div></div>
+</section>
+<section class="games" id="games">
+ <div class="heading"><div><p class="eyebrow">তোমার পছন্দের খেলা বেছে নাও</p><h2>২৬টি মজার গেম</h2></div><span class="count">একাই • দুজনে • বন্ধুদের সঙ্গে</span></div>
+ <div class="filters"><button class="filter active" data-filter="সব">সব গেম</button><button class="filter" data-filter="ধাঁধা">ধাঁধা</button><button class="filter" data-filter="কুইজ">কুইজ</button><button class="filter" data-filter="কাপল">কাপল</button><button class="filter" data-filter="মজার">মজার খেলা</button></div>
+ <div class="grid" id="gameGrid"></div>
+</section>
+<section class="how" id="how"><div><p class="eyebrow">খুব সহজ</p><h2>খেলা শুরু করতে বেশি কিছু লাগবে না।</h2><p>একটি গেম বেছে নাও। একা খেলতে পারো, অথবা পাশে থাকা সঙ্গীকে নিয়ে পালা করে খেলো। অনলাইন রুম ও র‍্যান্ডম ম্যাচ পরের ধাপে যুক্ত হবে।</p></div><div class="steps"><div><b>০১</b><span>পছন্দের গেম বেছে নাও</span></div><div><b>০২</b><span>একাই বা সঙ্গীকে নিয়ে খেলো</span></div><div><b>০৩</b><span>প্রশ্নের উত্তর দাও, পয়েন্ট জেতো</span></div></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="mark">♡</span> কাপল <b>ওয়ার্ল্ড</b></a><span>সবার প্রতি সম্মান রেখে খেলো।</span><span>© ২০২৬ কাপল ওয়ার্ল্ড</span></footer>
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="বন্ধ করো">×</button><p class="eyebrow" id="modeLabel">গেম</p><h2 id="modalTitle">খেলা</h2><p id="prompt" class="prompt"></p><div id="answerArea"></div><div class="modal-actions"><button class="secondary-btn" id="next">আরেকটি প্রশ্ন</button><button class="primary-btn" id="done">শেষ</button></div><p class="feedback" id="feedback" aria-live="polite"></p></div></div>
+<script src="script.js"></script>
+</body></html>
